@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sentry-purple: #362d59;
+  --color-sentry-pink: #e1567c;
+  --color-sentry-green: #33bf7f;
+  --color-niit-blue: #1e40af;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Smooth button press animation */
+.btn-trigger {
+  transition: all 0.2s ease;
+}
+.btn-trigger:active {
+  transform: scale(0.96);
+}
+
+/* Card hover glow */
+.scenario-card {
+  transition: all 0.3s ease;
+}
+.scenario-card:hover {
+  box-shadow: 0 0 24px rgba(225, 86, 124, 0.15);
+  border-color: rgba(225, 86, 124, 0.3);
+}
+
+/* Pulse animation for sending state */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.animate-pulse-dot {
+  animation: pulse-dot 1s ease-in-out infinite;
+}
